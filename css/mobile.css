@@ -451,6 +451,24 @@ javierunknos.com
         bottom: calc(-12 * var(--u));
       }
 
+      /* TYPEFACES es un enlace dentro del <p>: el área táctil ampliada va en el enlace, no en el <p>, que si no tapa el enlace y el toque no hace nada. */
+      html.is-phone body .section-typefaces > p:first-child::after {
+        content: none;
+      }
+
+      html.is-phone body .section-typefaces .section-link {
+        position: relative;
+      }
+
+      html.is-phone body .section-typefaces .section-link::after {
+        content: "";
+        position: absolute;
+        top: calc(-7 * var(--u));
+        bottom: calc(-7 * var(--u));
+        left: calc(-10 * var(--u));
+        right: calc(-10 * var(--u));
+      }
+
       html.is-phone body .toolbar {
         bottom: calc(25 * var(--u));
       }
